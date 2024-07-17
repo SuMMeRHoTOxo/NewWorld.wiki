@@ -4,8 +4,7 @@
 `https://discord.gg/HSRPjCEctm`
 
 伺服器IP
-台灣節點:`nwsv.net`      
-香港節點:`hk.nwsv.net`    
+台灣節點:`tw.nwsv.net`        
 日本節點:`jp.nwsv.net`                                                                                                                                                                                                                                                                                                                                                           
 
 伺服器版本
